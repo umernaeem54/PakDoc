@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.streamlit/secrets.toml
+local_packages/
+models/*
+!models/manifest.json
+collections/
+*.tmp
+*.part
+live_cache/
+.venv*/
+rerun-*.jsonl
+

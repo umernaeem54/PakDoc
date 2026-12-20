@@ -1,0 +1,5 @@
+# Preserve the original byte hashes in the model and evaluation manifests on Windows.
+*.py -text
+*.json -text
+data/snapshots/* -text
+*.png binary
