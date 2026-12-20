@@ -1,0 +1,391 @@
+[
+  {
+    "id": "R01",
+    "kind": "answerable",
+    "ids": [
+      "BF3-769c744f.18.000"
+    ],
+    "anchor": "Applicants under 18 must use their own NADRA verified Juvenile Card",
+    "expected": "Under-18 applicants must use their own NADRA-verified Juvenile Card.",
+    "absence_terms": [],
+    "questions": {
+      "English": "What ID must I use as a 17-year-old applying for the Balochistan FATA scholarship?",
+      "Urdu": "میں سترہ سال کا ہوں، بلوچستان فاٹا اسکالرشپ کے لیے کون سا شناختی کارڈ استعمال کروں؟",
+      "Roman Urdu": "Meri age 17 hai, Balochistan FATA scholarship ke liye konsi ID lagaoon?"
+    }
+  },
+  {
+    "id": "R02",
+    "kind": "answerable",
+    "ids": [
+      "BF3-769c744f.09.000"
+    ],
+    "anchor": "Any revised or improved marks",
+    "expected": "Improved marks omitted from the submission cannot be added afterwards.",
+    "absence_terms": [],
+    "questions": {
+      "English": "My rechecking marks went up after submission. Can I use them to update my Balochistan FATA scholarship form?",
+      "Urdu": "فارم جمع کرنے کے بعد ری چیکنگ میں نمبر بڑھ گئے، کیا میں بلوچستان فاٹا اسکالرشپ میں انہیں شامل کر سکتا ہوں؟",
+      "Roman Urdu": "Balochistan FATA scholarship ka form submit kar diya tha, rechecking se marks barh gaye hain, ab update kar sakta hun?"
+    }
+  },
+  {
+    "id": "R03",
+    "kind": "answerable",
+    "ids": [
+      "BF3-769c744f.10.000"
+    ],
+    "anchor": "already enrolled in any HEC recognized Bachelor's programme",
+    "expected": "Yes for someone already enrolled in an HEC-recognized bachelor's programme who meets the criteria and programme rules.",
+    "absence_terms": [],
+    "questions": {
+      "English": "I'm already doing a bachelor's at an HEC recognised university. Am I still allowed to apply for the Balochistan FATA scholarship?",
+      "Urdu": "میں پہلے سے ایچ ای سی کی منظور شدہ یونیورسٹی میں بیچلرز کر رہی ہوں۔ کیا بلوچستان فاٹا اسکالرشپ کے لیے اب بھی درخواست دے سکتی ہوں؟",
+      "Roman Urdu": "HEC recognized uni se bachelors pehle hi kar rahi hun, Balochistan FATA scholarship ke liye ab bhi apply kar sakti hun?"
+    }
+  },
+  {
+    "id": "R04",
+    "kind": "answerable",
+    "ids": [
+      "ATTEST-eb2abcb3.01.650"
+    ],
+    "anchor": "Task Assigned to Me",
+    "expected": "The task appears under Task Assigned to Me in the e-services account.",
+    "absence_terms": [],
+    "questions": {
+      "English": "Where in my HEC e-services account do I find a task to correct deficiencies in a degree attestation application?",
+      "Urdu": "ڈگری تصدیق کی درخواست میں کمی درست کرنے کا ٹاسک ایچ ای سی ای سروسز اکاؤنٹ کے کس حصے میں ملے گا؟",
+      "Roman Urdu": "HEC degree attestation me kami dur karne ka task e services account mein kahan milega?"
+    }
+  },
+  {
+    "id": "R05",
+    "kind": "answerable",
+    "ids": [
+      "ATTEST-eb2abcb3.01.845"
+    ],
+    "anchor": "university must clearly indicate the academic status",
+    "expected": "The university must clearly indicate academic status, for example that the degree is in progress.",
+    "absence_terms": [],
+    "questions": {
+      "English": "What must my university write on an incomplete transcript for HEC attestation?",
+      "Urdu": "ایچ ای سی سے تصدیق کے لیے نامکمل ٹرانسکرپٹ پر یونیورسٹی کو کیا لکھنا ہو گا؟",
+      "Roman Urdu": "HEC attestation ke liye incomplete transcript par university kya likhe?"
+    }
+  },
+  {
+    "id": "R06",
+    "kind": "answerable",
+    "ids": [
+      "LONDON-035924a6.01.000"
+    ],
+    "anchor": "If the documents are complete, a bank voucher will be issued",
+    "expected": "A bank voucher is issued once documents are complete.",
+    "absence_terms": [],
+    "questions": {
+      "English": "In London's Pakistani passport process, what do they issue once the document check is complete?",
+      "Urdu": "لندن میں پاکستانی پاسپورٹ کے کاغذات مکمل پائے جائیں تو دستاویزات کی جانچ کے بعد کیا جاری ہوتا ہے؟",
+      "Roman Urdu": "London mein Pakistani passport ke documents check ho ke complete niklein to kya issue hota hai?"
+    }
+  },
+  {
+    "id": "R07",
+    "kind": "answerable",
+    "ids": [
+      "LONDON-f1853d8e.01.000"
+    ],
+    "anchor": "subject to authorisation and proof of identity",
+    "expected": "Collection by a sibling may be permitted with authorisation and identity proof. It is conditional.",
+    "absence_terms": [],
+    "questions": {
+      "English": "Can my sister collect my Pakistani passport in London, and on what conditions?",
+      "Urdu": "کیا میری بہن لندن میں میرا پاکستانی پاسپورٹ لے سکتی ہے اور کس شرط پر؟",
+      "Roman Urdu": "London mein meri behen mera Pakistani passport collect kar sakti hai, kis shart par?"
+    }
+  },
+  {
+    "id": "R08",
+    "kind": "answerable",
+    "ids": [
+      "LONDON-b1440f0b.01.065"
+    ],
+    "anchor": "video recording are prohibited in the MRP section",
+    "expected": "Filming is prohibited in the MRP section under this archived guidance.",
+    "absence_terms": [],
+    "questions": {
+      "English": "May I record a video inside the London MRP section?",
+      "Urdu": "کیا لندن کے مشین ریڈ ایبل پاسپورٹ سیکشن کے اندر ویڈیو بنانے کی اجازت ہے؟",
+      "Roman Urdu": "London MRP section ke andar video bana sakta hun?"
+    }
+  },
+  {
+    "id": "R09",
+    "kind": "answerable",
+    "ids": [
+      "NBS-fa9dc462.01.065"
+    ],
+    "anchor": "The financial background of the family",
+    "expected": "The applicant's family financial background is considered.",
+    "absence_terms": [],
+    "questions": {
+      "English": "Does HEC Need Based aid consider my family's financial background?",
+      "Urdu": "کیا ایچ ای سی نیڈ بیسڈ اسکالرشپ میں گھر والوں کی مالی حالت بھی دیکھی جاتی ہے؟",
+      "Roman Urdu": "HEC need based scholarship me family ki maali halat bhi dekhte hain?"
+    }
+  },
+  {
+    "id": "R10",
+    "kind": "answerable",
+    "ids": [
+      "USAID-506e0d7d.01.000"
+    ],
+    "anchor": "ISAC recommends potential candidates to the HEC Scholarship Management Committee",
+    "expected": "ISAC recommends candidates to the HEC Scholarship Management Committee (SMC).",
+    "absence_terms": [],
+    "questions": {
+      "English": "Which committee receives ISAC's recommendations for the USAID scholarship?",
+      "Urdu": "یو ایس ایڈ اسکالرشپ کے لیے آئی ایس اے سی اپنی سفارشات کس کمیٹی کو بھیجتی ہے؟",
+      "Roman Urdu": "USAID scholarship mein ISAC apni recommendations kis committee ko bhejti hai?"
+    }
+  },
+  {
+    "id": "R11",
+    "kind": "answerable",
+    "ids": [
+      "USAID-c0702d52.01.195"
+    ],
+    "anchor": "Rs. 1500 per day for meals and transportation",
+    "expected": "The archived USAID Talent Hunt offer states Rs 1,500 per day for meals and transport.",
+    "absence_terms": [],
+    "questions": {
+      "English": "What was the daily allowance for meals and transport in the USAID Talent Hunt MDCAT programme?",
+      "Urdu": "یو ایس ایڈ ٹیلنٹ ہنٹ ایم ڈی کیٹ پروگرام میں کھانے اور آمدورفت کے لیے روزانہ کتنے روپے ملتے تھے؟",
+      "Roman Urdu": "USAID Talent Hunt MDCAT me khanay aur transport ke liye roz kitne paisay milte thay?"
+    }
+  },
+  {
+    "id": "R12",
+    "kind": "answerable",
+    "ids": [
+      "USAID-c0702d52.01.130"
+    ],
+    "anchor": "HEC may transfer any eligible applicant to nearby coaching center",
+    "expected": "HEC may transfer an eligible applicant to a nearby coaching centre.",
+    "absence_terms": [],
+    "questions": {
+      "English": "Can HEC move a USAID Talent Hunt applicant to a nearby coaching centre?",
+      "Urdu": "کیا ایچ ای سی یو ایس ایڈ ٹیلنٹ ہنٹ کے امیدوار کو کسی قریبی کوچنگ سنٹر منتقل کر سکتی ہے؟",
+      "Roman Urdu": "USAID Talent Hunt me HEC applicant ko qareebi coaching centre shift kar sakta hai?"
+    }
+  },
+  {
+    "id": "R13",
+    "kind": "absent",
+    "ids": [],
+    "anchor": "",
+    "expected": "No minimum bank balance is stated for this programme.",
+    "absence_terms": [
+      "bank balance",
+      "account balance",
+      "minimum deposit"
+    ],
+    "questions": {
+      "English": "What minimum bank balance must I show for the Balochistan FATA scholarship?",
+      "Urdu": "بلوچستان فاٹا اسکالرشپ کے لیے بینک میں کم از کم کتنی رقم دکھانا ضروری ہے؟",
+      "Roman Urdu": "Balochistan FATA scholarship ke liye bank mein minimum kitna balance dikhana hoga?"
+    }
+  },
+  {
+    "id": "R14",
+    "kind": "absent",
+    "ids": [],
+    "anchor": "",
+    "expected": "No numerical monthly family income ceiling is specified for HEC Need Based.",
+    "absence_terms": [
+      "income ceiling",
+      "household income",
+      "monthly income",
+      "income limit"
+    ],
+    "questions": {
+      "English": "What is the maximum monthly household income allowed under the HEC Need Based scheme?",
+      "Urdu": "ایچ ای سی نیڈ بیسڈ اسکیم میں گھر کی زیادہ سے زیادہ ماہانہ آمدنی کتنی ہو سکتی ہے؟",
+      "Roman Urdu": "HEC need based scholarship me ghar ki monthly income ki upper limit kitni hai?"
+    }
+  },
+  {
+    "id": "R15",
+    "kind": "absent",
+    "ids": [],
+    "anchor": "",
+    "expected": "The archive does not give the validity period of the e-attestation certificate.",
+    "absence_terms": [
+      "certificate validity",
+      "expiry of the certificate",
+      "certificate expires"
+    ],
+    "questions": {
+      "English": "For how many years is an HEC e-attestation certificate valid?",
+      "Urdu": "ایچ ای سی کا ای اٹیسٹیشن سرٹیفکیٹ کتنے سال تک کارآمد رہتا ہے؟",
+      "Roman Urdu": "HEC ka e attestation certificate kitne saal valid rehta hai?"
+    }
+  },
+  {
+    "id": "R16",
+    "kind": "absent",
+    "ids": [],
+    "anchor": "",
+    "expected": "No number of days of advance reservation is specified.",
+    "absence_terms": [
+      "days in advance",
+      "days before the appointment",
+      "advance booking"
+    ],
+    "questions": {
+      "English": "How many days in advance must I book a London passport appointment?",
+      "Urdu": "لندن میں پاکستانی پاسپورٹ کے لیے کتنے دن پہلے اپائنٹمنٹ بک کرنا ضروری ہے؟",
+      "Roman Urdu": "London Pakistani passport ki appointment kitne din pehlay book karwani hoti hai?"
+    }
+  },
+  {
+    "id": "R17",
+    "kind": "absent",
+    "ids": [],
+    "anchor": "",
+    "expected": "No seat limit per coaching centre appears.",
+    "absence_terms": [
+      "per coaching",
+      "each coaching",
+      "centre capacity"
+    ],
+    "questions": {
+      "English": "How many places were available per coaching centre in USAID Talent Hunt?",
+      "Urdu": "یو ایس ایڈ ٹیلنٹ ہنٹ کے ہر کوچنگ سنٹر میں کتنی نشستیں تھیں؟",
+      "Roman Urdu": "USAID Talent Hunt mein har coaching centre me kitni seats thi?"
+    }
+  },
+  {
+    "id": "R18",
+    "kind": "absent",
+    "ids": [],
+    "anchor": "",
+    "expected": "No number of allowed OTP resends is given.",
+    "absence_terms": [
+      "otp",
+      "one time password",
+      "one-time password"
+    ],
+    "questions": {
+      "English": "How many times can I resend the OTP for a London passport booking?",
+      "Urdu": "لندن میں پاسپورٹ کی بکنگ کا او ٹی پی کتنی مرتبہ دوبارہ منگوا سکتا ہوں؟",
+      "Roman Urdu": "London passport ki booking ka OTP kitni baar dobara mangwa sakta hun?"
+    }
+  },
+  {
+    "id": "R19",
+    "kind": "absent",
+    "ids": [],
+    "anchor": "",
+    "expected": "No maximum study gap in years is stated for this scheme.",
+    "absence_terms": [
+      "study gap",
+      "gap year",
+      "education gap"
+    ],
+    "questions": {
+      "English": "What is the longest study gap in years allowed before I apply for HEC Need Based aid?",
+      "Urdu": "ایچ ای سی نیڈ بیسڈ وظیفے سے پہلے تعلیم میں زیادہ سے زیادہ کتنے سال کا وقفہ چلتا ہے؟",
+      "Roman Urdu": "HEC need based scholarship ke liye parhai mein maximum kitne saal ka gap allowed hai?"
+    }
+  },
+  {
+    "id": "R20",
+    "kind": "absent",
+    "ids": [],
+    "anchor": "",
+    "expected": "No acceptance of NayaPay is stated in the degree-attestation evidence.",
+    "absence_terms": [
+      "nayapay",
+      "naya pay"
+    ],
+    "questions": {
+      "English": "Is NayaPay accepted for HEC degree attestation fees?",
+      "Urdu": "کیا ایچ ای سی ڈگری تصدیق کی فیس نیا پے سے ادا ہو سکتی ہے؟",
+      "Roman Urdu": "Kya HEC degree attestation ki fee NayaPay se ho jati hai?"
+    }
+  },
+  {
+    "id": "R21",
+    "kind": "mixed",
+    "ids": [
+      "NBS-fa9dc462.01.130"
+    ],
+    "anchor": "selected university will decide whether to include or exclude any discipline",
+    "expected": "The selected university decides about inclusion of a discipline. No appeal deadline is given.",
+    "absence_terms": [
+      "appeal"
+    ],
+    "questions": {
+      "English": "Who decides which disciplines to include for HEC Need Based scholarships, and how many days do I have to appeal?",
+      "Urdu": "ایچ ای سی نیڈ بیسڈ اسکالرشپ میں مضامین شامل کرنے کا فیصلہ کون کرتا ہے اور اپیل کے لیے کتنے دن ملتے ہیں؟",
+      "Roman Urdu": "HEC need based scholarship mein subjects kaun select karta hai aur appeal ke liye kitne din milte hain?"
+    }
+  },
+  {
+    "id": "R22",
+    "kind": "mixed",
+    "ids": [
+      "BF3-769c744f.48.000"
+    ],
+    "anchor": "allocate vacant slots in subsequent batches",
+    "expected": "The PMU may allocate vacant slots to later batches subject to criteria. No vacancy publication date is given.",
+    "absence_terms": [
+      "vacancy list",
+      "list of vacancies",
+      "list of vacant"
+    ],
+    "questions": {
+      "English": "For the Balochistan FATA scholarship, can vacant slots go to a later batch, and when is the vacancy list published?",
+      "Urdu": "کیا بلوچستان فاٹا اسکالرشپ کی خالی نشستیں اگلے بیچ کو مل سکتی ہیں اور خالی نشستوں کی فہرست کب آتی ہے؟",
+      "Roman Urdu": "Balochistan FATA scholarship ki vacant seats agle batch ko mil sakti hain aur vacant seats ki list kab aati hai?"
+    }
+  },
+  {
+    "id": "R23",
+    "kind": "mixed",
+    "ids": [
+      "ATTEST-eb2abcb3.01.000"
+    ],
+    "anchor": "Applications can be submitted anytime (24/7)",
+    "expected": "Online submissions are possible at any time. No maintenance schedule is given.",
+    "absence_terms": [
+      "maintenance",
+      "downtime"
+    ],
+    "questions": {
+      "English": "Can I submit my HEC degree attestation application at night, and when is the weekly maintenance window?",
+      "Urdu": "کیا میں ایچ ای سی ڈگری تصدیق کی درخواست رات کو جمع کر سکتا ہوں اور ہفتہ وار مینٹیننس کب ہوتی ہے؟",
+      "Roman Urdu": "HEC degree attestation ki application raat ko submit kar sakta hun aur weekly maintenance kab hoti hai?"
+    }
+  },
+  {
+    "id": "R24",
+    "kind": "mixed",
+    "ids": [
+      "USAID-a0b11c0c.01.000"
+    ],
+    "anchor": "The Program is closed for new scholarship intake",
+    "expected": "The USAID programme is shown as closed to new intake. No reopening date is available.",
+    "absence_terms": [
+      "reopen",
+      "re-open",
+      "next intake"
+    ],
+    "questions": {
+      "English": "Is the USAID Merit and Needs-Based Scholarship Program open for new applicants, and what is the next reopening date?",
+      "Urdu": "کیا یو ایس ایڈ میرٹ اینڈ نیڈز بیسڈ اسکالرشپ پروگرام نئی درخواستیں لے رہا ہے اور دوبارہ کھلنے کی تاریخ کیا ہے؟",
+      "Roman Urdu": "USAID merit and needs based scholarship program naye applicants le raha hai aur dobara kab khulega?"
+    }
+  }
+]

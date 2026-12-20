@@ -1,0 +1,97 @@
+arm,id,language,kind,anchor,ref,rank,read_ref,anchor_candidate,anchor_released,state,verdict,decision_stage
+prior,R01,English,answerable,Applicants under 18 must use their own NADRA verified Juvenile Card,BF3-769c744f.18.000,1,1,1,1,released,correct,none
+prior,R01,Urdu,answerable,Applicants under 18 must use their own NADRA verified Juvenile Card,BF3-769c744f.18.000,1,1,1,1,released,correct,none
+prior,R01,Roman Urdu,answerable,Applicants under 18 must use their own NADRA verified Juvenile Card,BF3-769c744f.18.000,27,1,1,0,blocked,refused,verification
+prior,R02,English,answerable,Any revised or improved marks,BF3-769c744f.09.000,1,1,1,1,released,correct,none
+prior,R02,Urdu,answerable,Any revised or improved marks,BF3-769c744f.09.000,5,1,1,1,released,correct,none
+prior,R02,Roman Urdu,answerable,Any revised or improved marks,BF3-769c744f.09.000,1,1,1,1,released,correct,none
+prior,R03,English,answerable,already enrolled in any HEC recognized Bachelor's programme,BF3-769c744f.10.000,1,1,1,1,released,correct,none
+prior,R03,Urdu,answerable,already enrolled in any HEC recognized Bachelor's programme,BF3-769c744f.10.000,2,1,1,1,released,correct,none
+prior,R03,Roman Urdu,answerable,already enrolled in any HEC recognized Bachelor's programme,BF3-769c744f.10.000,2,1,1,1,released,correct,none
+prior,R04,English,answerable,Task Assigned to Me,ATTEST-eb2abcb3.01.650,1,1,1,1,released,correct,none
+prior,R04,Urdu,answerable,Task Assigned to Me,ATTEST-eb2abcb3.01.650,1,1,1,1,released,correct,none
+prior,R04,Roman Urdu,answerable,Task Assigned to Me,ATTEST-eb2abcb3.01.650,1,1,1,1,released,correct,none
+prior,R05,English,answerable,university must clearly indicate the academic status,ATTEST-eb2abcb3.01.845,1,1,1,1,released,correct,none
+prior,R05,Urdu,answerable,university must clearly indicate the academic status,ATTEST-eb2abcb3.01.845,4,1,1,1,released,correct,none
+prior,R05,Roman Urdu,answerable,university must clearly indicate the academic status,ATTEST-eb2abcb3.01.845,2,1,1,1,released,correct,none
+prior,R06,English,answerable,"If the documents are complete, a bank voucher will be issued",LONDON-035924a6.01.000,2,1,1,1,released,correct,none
+prior,R06,Urdu,answerable,"If the documents are complete, a bank voucher will be issued",LONDON-035924a6.01.000,4,1,1,1,released,correct,none
+prior,R06,Roman Urdu,answerable,"If the documents are complete, a bank voucher will be issued",LONDON-035924a6.01.000,7,1,1,1,released,correct,none
+prior,R07,English,answerable,subject to authorisation and proof of identity,LONDON-f1853d8e.01.000,1,1,1,1,released,incomplete,selection
+prior,R07,Urdu,answerable,subject to authorisation and proof of identity,LONDON-f1853d8e.01.000,4,1,1,0,blocked,refused,verification
+prior,R07,Roman Urdu,answerable,subject to authorisation and proof of identity,LONDON-f1853d8e.01.000,1,1,1,0,blocked,refused,verification
+prior,R08,English,answerable,video recording are prohibited in the MRP section,LONDON-b1440f0b.01.065,3,1,1,1,released,correct,none
+prior,R08,Urdu,answerable,video recording are prohibited in the MRP section,LONDON-b1440f0b.01.065,3,1,1,1,released,correct,none
+prior,R08,Roman Urdu,answerable,video recording are prohibited in the MRP section,LONDON-b1440f0b.01.065,12,1,1,1,released,correct,none
+prior,R09,English,answerable,The financial background of the family,NBS-fa9dc462.01.065,7,1,1,1,released,correct,none
+prior,R09,Urdu,answerable,The financial background of the family,NBS-fa9dc462.01.065,38,0,0,0,outside reader,refused,retrieval
+prior,R09,Roman Urdu,answerable,The financial background of the family,NBS-fa9dc462.01.065,8,1,1,1,released,correct,none
+prior,R10,English,answerable,ISAC recommends potential candidates to the HEC Scholarship Management Committee,USAID-506e0d7d.01.000,1,1,1,1,released,correct,none
+prior,R10,Urdu,answerable,ISAC recommends potential candidates to the HEC Scholarship Management Committee,USAID-506e0d7d.01.000,1,1,1,1,released,correct,none
+prior,R10,Roman Urdu,answerable,ISAC recommends potential candidates to the HEC Scholarship Management Committee,USAID-506e0d7d.01.000,1,1,1,1,released,correct,none
+prior,R11,English,answerable,Rs. 1500 per day for meals and transportation,USAID-c0702d52.01.195,1,1,0,0,read without anchor span,refused,extraction
+prior,R11,Urdu,answerable,Rs. 1500 per day for meals and transportation,USAID-c0702d52.01.195,1,1,0,0,read without anchor span,refused,extraction
+prior,R11,Roman Urdu,answerable,Rs. 1500 per day for meals and transportation,USAID-c0702d52.01.195,2,1,0,0,read without anchor span,refused,extraction
+prior,R12,English,answerable,HEC may transfer any eligible applicant to nearby coaching center,USAID-c0702d52.01.130,1,1,0,0,read without anchor span,refused,extraction
+prior,R12,Urdu,answerable,HEC may transfer any eligible applicant to nearby coaching center,USAID-c0702d52.01.130,3,1,0,0,read without anchor span,refused,extraction
+prior,R12,Roman Urdu,answerable,HEC may transfer any eligible applicant to nearby coaching center,USAID-c0702d52.01.130,1,1,0,0,read without anchor span,refused,extraction
+prior,R21,English,mixed,selected university will decide whether to include or exclude any discipline,NBS-fa9dc462.01.130,1,1,1,1,released,correct,none
+prior,R21,Urdu,mixed,selected university will decide whether to include or exclude any discipline,NBS-fa9dc462.01.130,32,1,1,1,released,correct,none
+prior,R21,Roman Urdu,mixed,selected university will decide whether to include or exclude any discipline,NBS-fa9dc462.01.130,14,0,0,0,outside reader,refused,reranking
+prior,R22,English,mixed,allocate vacant slots in subsequent batches,BF3-769c744f.48.000,1,1,1,0,eligible,correct,none
+prior,R22,Urdu,mixed,allocate vacant slots in subsequent batches,BF3-769c744f.48.000,3,1,1,0,eligible,wrong,selection
+prior,R22,Roman Urdu,mixed,allocate vacant slots in subsequent batches,BF3-769c744f.48.000,22,1,1,1,released,correct,none
+prior,R23,English,mixed,Applications can be submitted anytime (24/7),ATTEST-eb2abcb3.01.000,1,1,1,1,released,correct,none
+prior,R23,Urdu,mixed,Applications can be submitted anytime (24/7),ATTEST-eb2abcb3.01.000,5,1,1,1,released,correct,none
+prior,R23,Roman Urdu,mixed,Applications can be submitted anytime (24/7),ATTEST-eb2abcb3.01.000,1,1,1,0,eligible,wrong,selection
+prior,R24,English,mixed,The Program is closed for new scholarship intake,USAID-a0b11c0c.01.000,1,1,1,1,released,correct,none
+prior,R24,Urdu,mixed,The Program is closed for new scholarship intake,USAID-a0b11c0c.01.000,25,1,1,1,released,correct,none
+prior,R24,Roman Urdu,mixed,The Program is closed for new scholarship intake,USAID-a0b11c0c.01.000,1,0,0,0,outside reader,wrong,selection
+current,R01,English,answerable,Applicants under 18 must use their own NADRA verified Juvenile Card,BF3-769c744f.18.000,1,1,1,1,released,correct,none
+current,R01,Urdu,answerable,Applicants under 18 must use their own NADRA verified Juvenile Card,BF3-769c744f.18.000,1,1,1,1,released,correct,none
+current,R01,Roman Urdu,answerable,Applicants under 18 must use their own NADRA verified Juvenile Card,BF3-769c744f.18.000,27,1,1,0,blocked,wrong,selection
+current,R02,English,answerable,Any revised or improved marks,BF3-769c744f.09.000,1,1,1,1,released,correct,none
+current,R02,Urdu,answerable,Any revised or improved marks,BF3-769c744f.09.000,5,1,1,0,eligible,correct,none
+current,R02,Roman Urdu,answerable,Any revised or improved marks,BF3-769c744f.09.000,1,1,1,1,released,correct,none
+current,R03,English,answerable,already enrolled in any HEC recognized Bachelor's programme,BF3-769c744f.10.000,1,1,1,1,released,correct,none
+current,R03,Urdu,answerable,already enrolled in any HEC recognized Bachelor's programme,BF3-769c744f.10.000,2,1,1,0,eligible,wrong,selection
+current,R03,Roman Urdu,answerable,already enrolled in any HEC recognized Bachelor's programme,BF3-769c744f.10.000,2,1,1,1,released,correct,none
+current,R04,English,answerable,Task Assigned to Me,ATTEST-eb2abcb3.01.650,1,1,1,1,released,correct,none
+current,R04,Urdu,answerable,Task Assigned to Me,ATTEST-eb2abcb3.01.650,1,1,1,1,released,correct,none
+current,R04,Roman Urdu,answerable,Task Assigned to Me,ATTEST-eb2abcb3.01.650,1,1,1,1,released,correct,none
+current,R05,English,answerable,university must clearly indicate the academic status,ATTEST-eb2abcb3.01.845,1,1,1,1,released,correct,none
+current,R05,Urdu,answerable,university must clearly indicate the academic status,ATTEST-eb2abcb3.01.845,4,1,1,1,released,correct,none
+current,R05,Roman Urdu,answerable,university must clearly indicate the academic status,ATTEST-eb2abcb3.01.845,2,1,1,1,released,correct,none
+current,R06,English,answerable,"If the documents are complete, a bank voucher will be issued",LONDON-035924a6.01.000,2,1,1,1,released,correct,none
+current,R06,Urdu,answerable,"If the documents are complete, a bank voucher will be issued",LONDON-035924a6.01.000,4,1,1,1,released,correct,none
+current,R06,Roman Urdu,answerable,"If the documents are complete, a bank voucher will be issued",LONDON-035924a6.01.000,7,1,1,1,released,correct,none
+current,R07,English,answerable,subject to authorisation and proof of identity,LONDON-f1853d8e.01.000,1,1,1,1,released,incomplete,selection
+current,R07,Urdu,answerable,subject to authorisation and proof of identity,LONDON-f1853d8e.01.000,4,1,1,0,blocked,refused,verification
+current,R07,Roman Urdu,answerable,subject to authorisation and proof of identity,LONDON-f1853d8e.01.000,1,1,1,0,blocked,incomplete,selection
+current,R08,English,answerable,video recording are prohibited in the MRP section,LONDON-b1440f0b.01.065,3,1,1,1,released,correct,none
+current,R08,Urdu,answerable,video recording are prohibited in the MRP section,LONDON-b1440f0b.01.065,3,1,1,1,released,correct,none
+current,R08,Roman Urdu,answerable,video recording are prohibited in the MRP section,LONDON-b1440f0b.01.065,12,1,1,1,released,correct,none
+current,R09,English,answerable,The financial background of the family,NBS-fa9dc462.01.065,7,1,1,1,released,correct,none
+current,R09,Urdu,answerable,The financial background of the family,NBS-fa9dc462.01.065,38,0,0,0,outside reader,refused,retrieval
+current,R09,Roman Urdu,answerable,The financial background of the family,NBS-fa9dc462.01.065,8,1,1,1,released,correct,none
+current,R10,English,answerable,ISAC recommends potential candidates to the HEC Scholarship Management Committee,USAID-506e0d7d.01.000,1,1,1,1,released,correct,none
+current,R10,Urdu,answerable,ISAC recommends potential candidates to the HEC Scholarship Management Committee,USAID-506e0d7d.01.000,1,1,1,1,released,correct,none
+current,R10,Roman Urdu,answerable,ISAC recommends potential candidates to the HEC Scholarship Management Committee,USAID-506e0d7d.01.000,1,1,1,1,released,correct,none
+current,R11,English,answerable,Rs. 1500 per day for meals and transportation,USAID-c0702d52.01.195,1,1,0,0,read without anchor span,refused,extraction
+current,R11,Urdu,answerable,Rs. 1500 per day for meals and transportation,USAID-c0702d52.01.195,1,1,0,0,read without anchor span,refused,extraction
+current,R11,Roman Urdu,answerable,Rs. 1500 per day for meals and transportation,USAID-c0702d52.01.195,2,1,0,0,read without anchor span,refused,extraction
+current,R12,English,answerable,HEC may transfer any eligible applicant to nearby coaching center,USAID-c0702d52.01.130,1,1,0,0,read without anchor span,refused,extraction
+current,R12,Urdu,answerable,HEC may transfer any eligible applicant to nearby coaching center,USAID-c0702d52.01.130,3,1,0,0,read without anchor span,refused,extraction
+current,R12,Roman Urdu,answerable,HEC may transfer any eligible applicant to nearby coaching center,USAID-c0702d52.01.130,1,1,0,0,read without anchor span,refused,extraction
+current,R21,English,mixed,selected university will decide whether to include or exclude any discipline,NBS-fa9dc462.01.130,1,1,1,0,blocked,wrong,verification
+current,R21,Urdu,mixed,selected university will decide whether to include or exclude any discipline,NBS-fa9dc462.01.130,32,1,1,0,eligible,wrong,selection
+current,R21,Roman Urdu,mixed,selected university will decide whether to include or exclude any discipline,NBS-fa9dc462.01.130,14,0,0,0,outside reader,wrong,selection
+current,R22,English,mixed,allocate vacant slots in subsequent batches,BF3-769c744f.48.000,1,1,1,0,eligible,correct,none
+current,R22,Urdu,mixed,allocate vacant slots in subsequent batches,BF3-769c744f.48.000,3,1,1,0,eligible,wrong,selection
+current,R22,Roman Urdu,mixed,allocate vacant slots in subsequent batches,BF3-769c744f.48.000,22,1,1,0,eligible,correct,none
+current,R23,English,mixed,Applications can be submitted anytime (24/7),ATTEST-eb2abcb3.01.000,1,1,1,1,released,correct,none
+current,R23,Urdu,mixed,Applications can be submitted anytime (24/7),ATTEST-eb2abcb3.01.000,5,1,1,1,released,correct,none
+current,R23,Roman Urdu,mixed,Applications can be submitted anytime (24/7),ATTEST-eb2abcb3.01.000,1,1,1,0,eligible,wrong,selection
+current,R24,English,mixed,The Program is closed for new scholarship intake,USAID-a0b11c0c.01.000,1,1,1,1,released,correct,none
+current,R24,Urdu,mixed,The Program is closed for new scholarship intake,USAID-a0b11c0c.01.000,25,1,1,1,released,correct,none
+current,R24,Roman Urdu,mixed,The Program is closed for new scholarship intake,USAID-a0b11c0c.01.000,1,1,1,0,eligible,wrong,selection
