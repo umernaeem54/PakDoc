@@ -1,0 +1,93 @@
+{
+  "ATTEST": {
+    "title": "HEC · Degree attestation",
+    "match": "degree|attestation|attest|equivalence|transcript|ڈگری|تصدیق|tasdeeq|tasdiq"
+  },
+  "NBS": {
+    "title": "HEC · Need Based scholarships",
+    "match": "need[ -]?based|نیڈ بیسڈ|ضرورت پر مبنی"
+  },
+  "BF3": {
+    "title": "HEC · Balochistan and FATA",
+    "match": "balochistan|baluchistan|fata|بلوچستان|فاٹا"
+  },
+  "USAID": {
+    "title": "HEC · USAID scholarships",
+    "match": "usaid|flood|سیلاب"
+  },
+  "LONDON": {
+    "title": "Pakistan High Commission · London",
+    "match": "london|لندن|landan"
+  },
+  "FBR": {
+    "title": "FBR · Income tax registration",
+    "match": "fbr|taxpayer|income tax|ntn|iris|انکم ٹیکس|ٹیکس|ٹیکس دہندہ",
+    "urls": [
+      "https://www.fbr.gov.pk/categ/active-taxpayer-list-income-tax/51148/30846/71148",
+      "https://www.fbr.gov.pk/categ/register-income-tax/51147/30846/%2071149"
+    ]
+  },
+  "POLICE": {
+    "title": "Punjab Police · Khidmat Markaz",
+    "match": "punjab police|khidmat|character certificate|خدمت مرکز|پنجاب پولیس|کریکٹر سرٹیفکیٹ",
+    "urls": [
+      "https://punjabpolice.gov.pk/pkm-timeframe",
+      "https://punjabpolice.gov.pk/Police_Khidmat_Markaz"
+    ]
+  },
+  "RAIL": {
+    "title": "Pakistan Railways · Passenger services",
+    "match": "train|railway|rail ticket|ریلوے|ٹرین",
+    "urls": [
+      "https://www.pakrail.gov.pk/Faq.aspx",
+      "https://www.pakrail.gov.pk/TermsAndConditions.aspx"
+    ]
+  },
+  "POST": {
+    "title": "Pakistan Post · Domestic parcels",
+    "match": "pakistan post|domestic parcel|ڈاک|پارسل|parcel|daak",
+    "urls": [
+      "https://www.pakpost.gov.pk/domestic_parcels.php"
+    ]
+  },
+  "RESCUE": {
+    "title": "Punjab · Rescue 1122",
+    "match": "rescue|1122|ریسکیو|ambulance|ایمبولینس",
+    "urls": [
+      "https://www.rescue.gov.pk/Introduction.aspx",
+      "https://www.rescue.gov.pk/ambulanceservice.aspx"
+    ]
+  },
+  "DGIP": {
+    "title": "DGI&P · Pakistani passports",
+    "match": "dgip|dgi&p|پاسپورٹ آفس|passport office pakistan",
+    "urls": [
+      "https://dgip.gov.pk/passport/ordinary-passport.php",
+      "https://dgip.gov.pk/faq/faq.php"
+    ]
+  },
+  "NADRA": {
+    "title": "NADRA · Identity cards",
+    "match": "nadra|نادرا|nicop|شناختی کارڈ|cnic",
+    "urls": [
+      "https://www.nadra.gov.pk/identityDocument/cnic?tab=nic",
+      "https://www.nadra.gov.pk/feeStructure"
+    ]
+  },
+  "ICT": {
+    "title": "Islamabad · Domicile certificate",
+    "match": "domicile|ڈومیسائل",
+    "urls": [
+      "https://ictadministration.gov.pk/domicile-certificate/"
+    ]
+  },
+  "MOFA": {
+    "title": "Foreign Affairs · Apostille",
+    "match": "apostille|mofa|وزارت خارجہ",
+    "urls": [
+      "https://attestation.mofa.gov.pk/apostille-checklist",
+      "https://attestation.mofa.gov.pk/",
+      "https://www.mofa.gov.pk/tabs/consular-service-attestation-of-documents"
+    ]
+  }
+}
