@@ -2,7 +2,7 @@
 
 **Evidence-grounded question answering for Pakistani public services**  
 CS 5316, Lahore University of Management Sciences, Fall 2026  
-Group 21 · Muhammad Umar, Muhammad Ahmad, Abdullah Haider and Zoona Khan
+Group 21 · Muhammad Umar, Muhammad Ahmed, Abdullah Haider and Zoona Khan
 
 Ask a question in English, اردو or Roman Urdu. PakDoc searches official documents, quotes the English evidence and links to its source. If a question asks for two facts and the archive supports just one, PakDoc can answer that part and identify what remains unknown.
 
